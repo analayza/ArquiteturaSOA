@@ -1,0 +1,18 @@
+{
+	"ulid": "01KBB59PSP59ZP5PAC462VAP1K",
+	"minTime": 1764355878334,
+	"maxTime": 1764360000000,
+	"stats": {
+		"numSamples": 208226,
+		"numFloatSamples": 208226,
+		"numSeries": 1303,
+		"numChunks": 2547
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KBB59PSP59ZP5PAC462VAP1K"
+		]
+	},
+	"version": 1
+}

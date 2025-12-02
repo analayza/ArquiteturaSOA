@@ -1,0 +1,18 @@
+{
+	"ulid": "01KBGDRM1SNX7BK6QQR2WM3M1H",
+	"minTime": 1764540000000,
+	"maxTime": 1764547200000,
+	"stats": {
+		"numSamples": 414968,
+		"numFloatSamples": 414968,
+		"numSeries": 1214,
+		"numChunks": 4164
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KBGDRM1SNX7BK6QQR2WM3M1H"
+		]
+	},
+	"version": 1
+}
